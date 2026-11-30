@@ -87,11 +87,13 @@ jobs:
             # Build and push multi-platform image
             if [ "$push_build_tag" -eq 1 ]; then
               docker buildx build --platform linux/amd64,linux/arm64 \
+                --build-arg TAG=<< parameters.final_tag >> \
                 --build-arg ORG=<< parameters.org >> --build-arg BRANCH=<< parameters.branch >> \
                 -t hysds/redis:${build_tag} -t hysds/redis:<< parameters.final_tag >> \
                 -f docker/Dockerfile . --push
             else
               docker buildx build --platform linux/amd64,linux/arm64 \
+                --build-arg TAG=<< parameters.final_tag >> \
                 --build-arg ORG=<< parameters.org >> --build-arg BRANCH=<< parameters.branch >> \
                 -t hysds/redis:<< parameters.final_tag >> \
                 -f docker/Dockerfile . --push
