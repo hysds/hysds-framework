@@ -2210,7 +2210,7 @@ workflows:
             branches:
               only: develop
       - build-hysds_base-amd64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2220,7 +2220,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_base-arm64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2230,7 +2230,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_base-manifest:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2243,7 +2243,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_dev-amd64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2255,7 +2255,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_dev-arm64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2267,7 +2267,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_dev-manifest:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2291,7 +2291,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_cuda_base-amd64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2303,7 +2303,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_cuda_base-arm64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2315,7 +2315,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_cuda_base-manifest:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2328,7 +2328,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_cuda_dev-amd64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2340,7 +2340,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_cuda_dev-arm64:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2352,7 +2352,7 @@ workflows:
             branches:
               only: HC-623
       - build-hysds_cuda_dev-manifest:
-          branch: HC-623
+          branch: develop
           build_tag: ""
           final_tag: HC-623
           context:
@@ -2370,7 +2370,7 @@ workflows:
           final_tag: HC-623
           framework_branch: HC-623
           hysds_release: develop
-          base_branch: HC-623
+          base_branch: develop
           context:
             - docker-hub-creds
             - git-oauth-token
@@ -2385,7 +2385,7 @@ workflows:
           final_tag: HC-623
           framework_branch: HC-623
           hysds_release: develop
-          base_branch: HC-623
+          base_branch: develop
           context:
             - docker-hub-creds
             - git-oauth-token
@@ -2400,7 +2400,7 @@ workflows:
           final_tag: HC-623
           framework_branch: HC-623
           hysds_release: develop
-          base_branch: HC-623
+          base_branch: develop
           context:
             - docker-hub-creds
             - git-oauth-token
@@ -2416,7 +2416,7 @@ workflows:
           final_tag: HC-623
           framework_branch: HC-623
           hysds_release: develop
-          base_branch: HC-623
+          base_branch: develop
           context:
             - docker-hub-creds
             - git-oauth-token
@@ -2432,7 +2432,7 @@ workflows:
           final_tag: HC-623
           framework_branch: HC-623
           hysds_release: develop
-          base_branch: HC-623
+          base_branch: develop
           context:
             - docker-hub-creds
             - git-oauth-token
@@ -2448,7 +2448,7 @@ workflows:
           final_tag: HC-623
           framework_branch: HC-623
           hysds_release: develop
-          base_branch: HC-623
+          base_branch: develop
           context:
             - docker-hub-creds
             - git-oauth-token
