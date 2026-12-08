@@ -330,7 +330,7 @@ if [[ "$DEV" == 1 ]]; then
   
   
   # clone mozart package
-  install_dev_repo $OPS mozart https://github.com/hysds/mozart.git
+  install_dev_repo $OPS mozart https://github.com/hysds/mozart.git HC-681
   
   
   # clone sdscli package
@@ -338,7 +338,7 @@ if [[ "$DEV" == 1 ]]; then
   
   
   # clone grq2 package
-  install_dev_repo $OPS grq2 https://github.com/hysds/grq2.git
+  install_dev_repo $OPS grq2 https://github.com/hysds/grq2.git HC-681
   
   
   # clone pele package
